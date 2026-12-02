@@ -6,15 +6,16 @@
 <title>Dobbin counter</title>
 <style>
   html,body{margin:0;background:transparent;}
-  .wrap{display:flex;gap:150px;justify-content:center;font-family:Avenir,Arial,sans-serif;color:#404040;text-align:center;padding:8px 0;}
-  .num{font-size:72px;font-weight:700;line-height:1.1;}
-  .lab{font-size:22px;}
+  .wrap{display:flex;gap:60px;justify-content:center;font-family:Avenir,Arial,sans-serif;color:#404040;text-align:center;padding:8px 0;}
+  .num{font-size:clamp(28px,6vw,72px);font-weight:700;line-height:1.1;}
+  .lab{font-size:clamp(12px,2vw,22px);}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div><div class="num">+<span class="n" data-v="175">0</span></div><div class="lab">Projects</div></div>
   <div><div class="num">+<span class="n" data-v="93">0</span></div><div class="lab">Countries</div></div>
+  <div><div class="num">+<span class="n" data-v="149">0</span></div><div class="lab">Clients</div></div>
 </div>
 <script>
 document.querySelectorAll('.n').forEach(function(el){
